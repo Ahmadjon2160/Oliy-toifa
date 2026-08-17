@@ -1,0 +1,334 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background:
+        linear-gradient(135deg, #eaf7ff, #ffffff);
+
+    color: #123c68;
+}
+
+
+/* ASOSIY KONTEYNER */
+
+.container {
+    width: 95%;
+    max-width: 1400px;
+
+    margin: 30px auto;
+
+    padding: 35px;
+
+    background:
+        linear-gradient(
+            rgba(255,255,255,.92),
+            rgba(235,248,255,.94)
+        ),
+        url("images/maktab.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 40px rgba(0,0,0,.15);
+}
+
+
+/* SARLAVHA */
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.school {
+    font-size: 40px;
+    font-weight: bold;
+    color: #07529a;
+}
+
+.title {
+    font-size: 30px;
+    color: #158044;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.slogan {
+    margin-top: 10px;
+    font-size: 19px;
+    font-style: italic;
+    color: #39749d;
+}
+
+
+/* BO'LIM TUGMALARI */
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 15px;
+
+    margin: 30px 0;
+}
+
+.menu button {
+    border: none;
+
+    padding: 15px 25px;
+
+    border-radius: 30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0865ad,
+            #15995a
+        );
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+    box-shadow:
+        0 5px 12px rgba(0,0,0,.15);
+}
+
+
+.menu button:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.25);
+}
+
+
+.menu button.active {
+    background: #f2a900;
+}
+
+
+/* BO'LIM NOMI */
+
+.section-title {
+    text-align: center;
+
+    font-size: 26px;
+
+    color: #08713b;
+
+    margin: 30px 0;
+}
+
+
+/* BOSHLANG'ICH MATN */
+
+.welcome {
+    text-align: center;
+
+    color: #777;
+
+    font-size: 18px;
+
+    margin: 30px;
+}
+
+
+/* USTOZLAR */
+
+.teachers {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(190px, 1fr));
+
+    gap: 20px;
+}
+
+
+/* USTOZ KARTOCHKASI */
+
+.teacher {
+    background: rgba(255,255,255,.97);
+
+    border-radius: 18px;
+
+    padding: 18px;
+
+    text-align: center;
+
+    border: 2px solid #dcecf5;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,.12);
+
+    transition: .4s;
+
+    animation: chiqish .5s;
+}
+
+
+.teacher:hover {
+    transform:
+        translateY(-8px)
+        scale(1.02);
+
+    border-color: #21a653;
+
+    box-shadow:
+        0 12px 25px rgba(0,0,0,.20);
+}
+
+
+/* USTOZ RASMI */
+
+.teacher img {
+    width: 125px;
+    height: 125px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #20a653;
+
+    padding: 3px;
+
+    background: white;
+}
+
+
+.teacher h3 {
+    margin-top: 12px;
+
+    font-size: 15px;
+
+    color: #14528b;
+}
+
+
+.teacher p {
+    margin-top: 7px;
+
+    font-size: 13px;
+
+    color: #555;
+
+    line-height: 1.4;
+}
+
+
+/* ANIMATSIYA */
+
+@keyframes chiqish {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* FOOTER */
+
+footer {
+    margin-top: 40px;
+
+    text-align: center;
+
+    padding: 20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #075ca5,
+            #168a54
+        );
+
+    color: white;
+
+    border-radius: 20px;
+
+    font-size: 19px;
+
+    font-weight: bold;
+}
+
+
+/* TELEFON UCHUN */
+
+@media(max-width:700px) {
+
+    .container {
+        padding: 15px;
+    }
+
+    .school {
+        font-size: 25px;
+    }
+
+    .title {
+        font-size: 20px;
+    }
+
+    .slogan {
+        font-size: 14px;
+    }
+
+    .menu {
+        gap: 8px;
+    }
+
+    .menu button {
+        font-size: 12px;
+        padding: 10px 14px;
+    }
+
+    .teachers {
+        grid-template-columns:
+            repeat(2,1fr);
+
+        gap: 10px;
+    }
+
+    .teacher {
+        padding: 10px;
+    }
+
+    .teacher img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .teacher h3 {
+        font-size: 11px;
+    }
+
+    .teacher p {
+        font-size: 10px;
+    }
+}
